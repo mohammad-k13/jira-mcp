@@ -88,6 +88,7 @@ APP-1851 رو Done کن
 | `jira_add_worklog` | ثبت زمان |
 | `jira_get_worklogs` | لیست ورک‌لاگ‌ها |
 | `jira_update_worklog` | ویرایش ورک‌لاگ |
+| `jira_delete_worklog` | حذف ورک‌لاگ |
 
 ### نمونه JQL
 
