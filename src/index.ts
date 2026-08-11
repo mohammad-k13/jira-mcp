@@ -247,6 +247,23 @@ async function main() {
   );
 
   server.tool(
+    "jira_delete_worklog",
+    "Delete a worklog from an issue.",
+    {
+      issueKey: z.string().describe("Issue key, e.g. APP-1851"),
+      worklogId: z.string().describe("Worklog id to delete"),
+    },
+    async ({ issueKey, worklogId }) => {
+      try {
+        await jira.deleteWorklog(issueKey, worklogId);
+        return text({ ok: true, issueKey, worklogId, deleted: true });
+      } catch (err) {
+        return errorResult(err);
+      }
+    },
+  );
+
+  server.tool(
     "jira_update_issue",
     "Update common issue fields (summary, description, labels, assignee username).",
     {
