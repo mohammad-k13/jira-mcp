@@ -5,8 +5,8 @@
       "args": ["E:/jira-mcp/dist/index.js"],
       "env": {
         "JIRA_BASE_URL": "https://jira.sisoog.com",
-        "JIRA_USERNAME": "mk13",
-        "JIRA_API_TOKEN": "your-pat-or-password",
+        "JIRA_USERNAME": "YOUR_USER",
+        "JIRA_API_TOKEN": "YOUR_PASSWORD_OR_PAT",
         "JIRA_AUTH_TYPE": "basic"
       }
     }
