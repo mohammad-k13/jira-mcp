@@ -242,6 +242,13 @@ export class JiraClient {
       { name: accountName },
     );
   }
+
+  deleteWorklog(issueKey: string, worklogId: string) {
+    return this.request<void>(
+      "DELETE",
+      `/rest/api/2/issue/${encodeURIComponent(issueKey)}/worklog/${encodeURIComponent(worklogId)}`,
+    );
+  }
 }
 
 export function summarizeIssue(issue: any): JiraIssueSummary {
