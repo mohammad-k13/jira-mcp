@@ -1,0 +1,27 @@
+{
+  "name": "jira-sisoog-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for self-hosted Jira (task management + worklogs)",
+  "type": "module",
+  "bin": {
+    "jira-mcp": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "prepare": "npm run build"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.21",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}
