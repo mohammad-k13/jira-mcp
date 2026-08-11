@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+*.log
+.DS_Store
+*.postman_collection.json
+jira.sisoog.postman_collection.json
