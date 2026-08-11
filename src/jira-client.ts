@@ -252,12 +252,13 @@ export class JiraClient {
 }
 
 export function summarizeIssue(issue: any): JiraIssueSummary {
+  const assignee = issue.fields?.assignee;
   return {
     key: issue.key,
     id: String(issue.id),
     summary: issue.fields?.summary ?? "",
     status: issue.fields?.status?.name,
-    assignee: issue.fields?.assignee?.displayName ?? issue.fields?.assignee?.name ?? null,
+    assignee: assignee?.displayName ?? assignee?.name ?? null,
     issuetype: issue.fields?.issuetype?.name,
     priority: issue.fields?.priority?.name,
     updated: issue.fields?.updated,
