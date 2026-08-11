@@ -28,6 +28,8 @@ npm run build
 
 نمونه: فایل `.env.example` را ببینید. برای Cursor، مقادیر را در کانفیگ MCP بگذارید (نه در گیت).
 
+اگر Jira Data Center از Personal Access Token پشتیبانی می‌کند، همان را در `JIRA_API_TOKEN` بگذارید. برای PATهای Bearer مقدار `JIRA_AUTH_TYPE=bearer` را ست کنید؛ در غیر این صورت `basic` کافی است.
+
 ## اتصال به Cursor
 
 در `%USERPROFILE%\.cursor\mcp.json`:
