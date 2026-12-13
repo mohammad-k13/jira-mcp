@@ -129,3 +129,7 @@ npm start      # اجرای dist
 
 See [workflow API coverage and setup](docs/workflow-api.md) and [LibreChat configuration example](librechat.example.yaml).
 New scheme writes are off by default; set JIRA_ENABLE_WORKFLOW_WRITES=true in the MCP process environment only for authorized testing.
+
+## Issue, Epic and Component management
+
+See [new tools and setup](docs/issue-epic-component-api.md). Enable new mutations with JIRA_ENABLE_ISSUE_ADMIN_WRITES=true only for authorized testing.
