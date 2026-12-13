@@ -1,0 +1,29 @@
+# Merge into your existing LibreChat configuration (retain its version field).
+# Paths refer to the LibreChat backend environment, including inside Docker.
+mcpServers:
+  jira:
+    type: stdio
+    command: node
+    args:
+      - /opt/jira-mcp/dist/index.js
+    env:
+      JIRA_BASE_URL: "${JIRA_BASE_URL}"
+      JIRA_USERNAME: "${JIRA_USERNAME}"
+      JIRA_API_TOKEN: "${JIRA_API_TOKEN}"
+      JIRA_AUTH_TYPE: "${JIRA_AUTH_TYPE}"
+      JIRA_ENABLE_WORKFLOW_WRITES: "false"
+
+endpoints:
+  custom:
+    - name: OmniRoute
+      apiKey: "${OMNIROUTE_API_KEY}"
+      baseURL: "${OMNIROUTE_BASE_URL}"
+      models:
+        default:
+          - "${OMNIROUTE_MODEL}"
+        fetch: false
+      titleConvo: false
+# Example base URL: http://127.0.0.1:20128/v1 for a non-container deployment.
+# In Docker use the reachable gateway service hostname or host address.
+# Create a LibreChat Agent using the custom endpoint and enable Jira MCP tools.
+# Do not deploy shared privileged Jira credentials to a multi-user chat server.

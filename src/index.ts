@@ -2,6 +2,7 @@
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
 import { z } from "zod";
+import { registerWorkflowTools } from "./workflow-tools.js";
 import {
   JiraClient,
   loadConfig,
@@ -383,6 +384,8 @@ async function main() {
       }
     },
   );
+
+  registerWorkflowTools(server, jira);
 
   const transport = new StdioServerTransport();
   await server.connect(transport);

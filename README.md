@@ -124,3 +124,8 @@ npm start      # اجرای dist
 | `401 Unauthorized` | یوزرنیم/پسورد یا PAT و `JIRA_AUTH_TYPE` را بررسی کنید |
 | `403 Forbidden` روی worklog | دسترسی Log Work در Jira را چک کنید |
 | ابزار جدید نیست | بعد از `npm run build` سرور MCP را Reload کنید |
+
+## Workflow administration (Jira 11.3)
+
+See [workflow API coverage and setup](docs/workflow-api.md) and [LibreChat configuration example](librechat.example.yaml).
+New scheme writes are off by default; set JIRA_ENABLE_WORKFLOW_WRITES=true in the MCP process environment only for authorized testing.
